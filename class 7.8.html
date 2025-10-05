@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VII.8 LDKS MTSN 1 KOTA BEKASI</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f6faff;
+      color: #003366;
+      overflow-x: hidden;
+    }
+
+    /* Fade-in logo splash */
+    #splash {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #f6faff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: fadeOut 2s ease 2s forwards;
+      z-index: 10;
+    }
+
+    #splash img {
+      width: 180px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      background: #e2efff;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    header img {
+      height: 45px;
+      margin-right: 10px;
+    }
+
+    h1 {
+      font-size: 1.2rem;
+      margin: 0;
+    }
+
+    section {
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 700px;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      border-bottom: 2px solid #c2dcff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      margin-top: 5px;
+      font-size: 0.9rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash">
+    <img src="logo.png" alt="Logo Kelas 7.8">
+  </div>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Logo">
+    <h1>VII.8 LDKS MTSN 1 KOTA BEKASI</h1>
+  </header>
+
+  <!-- Struktur Kelas -->
+  <section id="struktur">
+    <div class="card">
+      <h2>STRUKTUR KELAS</h2>
+      <p><strong>Ketua Kelas:</strong> ZAINA</p>
+      <p><strong>Wakil Ketua:</strong> NANDA</p>
+      <p><strong>Sekretaris:</strong> SALSABILA</p>
+      <p><strong>Bendahara:</strong> ARA</p>
+    </div>
+  </section>
+
+  <!-- Jadwal Pelajaran -->
+  <section id="jadwal">
+    <div class="card">
+      <h2>JADWAL PELAJARAN</h2>
+      <p><b>SENIN:</b> IPA, IPS, BK, MTK, PENDIDIKAN PANCASILA</p>
+      <p><b>SELASA:</b> B.INDO, MTK, TAHFIDZ, AKIDAH AKHLAK, B.ARAB</p>
+      <p><b>RABU:</b> B.INDO, TAHFIDZ, B.ARAB, FIKIH, PENDIDIKAN PANCASILA</p>
+      <p><b>KAMIS:</b> B.INGGRIS, QURDIS, SKI, INFORMATIKA</p>
+      <p><b>JUM'AT:</b> SENI BUDAYA, IPA, IPS, PJOK</p>
+    </div>
+  </section>
+
+  <!-- Galeri Foto -->
+  <section id="galeri">
+    <div class="card">
+      <h2>GALERI LDKS</h2>
+      <div class="gallery">
+        <div>
+          <img src="IMG-20250909-WA0021.jpg" alt="Foto 1">
+          <p class="caption">MOMEN KEBERSAMAAN DI LDKS</p>
+        </div>
+        <div>
+          <img src="IMG-20250909-WA0041.jpg" alt="Foto 2">
+          <p class="caption">PELATIHAN KEPEMIMPINAN</p>
+        </div>
+        <div>
+          <img src="IMG_8992.jpg" alt="Foto 3">
+          <p class="caption">SUASANA KEGIATAN OUTBOUND</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
